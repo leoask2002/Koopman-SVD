@@ -1,5 +1,7 @@
 # Koopman–NeuralSVD
 
+**Controlled dynamics study.** See the [free-floating arm and actuated pendulum results](reports/space/README.md) and [local reproduction commands](experiments/space/README.md). The study tests whether pretraining helps forecast the effect of new torque sequences.
+
 Learn singular functions of a Koopman conditional-expectation operator from lagged state pairs using neural networks and the **jointly nested low-rank objective**. This refresh adds an installable package, bounded CPU experiments, train/validation/test separation, correct multi-step operator composition, checkpoints, and regression tests.
 
 The original 2024 NeuralSVD experiments remain in `methods/`, `examples/`, and `scripts/`; their instructions are preserved in [the upstream README](docs/upstream-neuralsvd.md). The new supported identification API is `koopman_svd`. Historical experiment dependencies are not installed by the new package.
