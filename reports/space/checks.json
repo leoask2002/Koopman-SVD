@@ -1,0 +1,8 @@
+{
+  "max_accel": 1.4210854715202004e-14,
+  "max_linear_momentum": 6.245004513516506e-16,
+  "max_angular_momentum": 2.0682880408351423e-10,
+  "max_energy_work": 1.7042442457260165e-10,
+  "max_angle_refinement": 5.48494116792142e-09,
+  "max_speed_refinement": 7.996657780395822e-09
+}
