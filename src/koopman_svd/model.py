@@ -87,7 +87,8 @@ class NeuralKoopmanSVD:
         self.hidden_dims = tuple(hidden_dims)
         self.seed = int(seed)
         self.dtype = dtype
-        self.device = torch.device(device)
+        # A tensor allocated on "cuda" has a concrete index (e.g. cuda:0).
+        self.device = torch.empty(0, device=device).device
         self.feature_map = feature_map
         self.include_constant = bool(include_constant)
         self.calibration_rcond = float(calibration_rcond)
